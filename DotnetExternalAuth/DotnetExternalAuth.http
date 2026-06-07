@@ -1,0 +1,6 @@
+@DotnetExternalAuth_HostAddress = http://localhost:5045
+
+GET {{DotnetExternalAuth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
